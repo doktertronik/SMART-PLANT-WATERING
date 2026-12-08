@@ -87,7 +87,7 @@ IMAGE :
 https://github.com/user-attachments/assets/43d0d7f5-006c-4cad-88dd-1aaf292d5614  
   
 
-gunaka arduino ide untuk upload file .ino  
-gunakan AVRdude,XLoader,atau yang lain untuk upload file .hex  
+Use the Arduino IDE to upload .ino files.  
+Use AVRdude, XLoader, or other similar tools to upload .hex files.
 
 
