@@ -7,7 +7,6 @@ DIAGRAM SKEMATIK :
 <img width="670" height="464" alt="SKEMATIK" src="https://github.com/user-attachments/assets/cf169559-a3ef-4744-b5b4-20bc7c16c4bc" />  
 
 PIN CONNECTION SCHEME:  
----------------------------------------------------------------  
 | Arduino Nano | Module | Description |  
 | :--- | :---: | ---: | 
 | A4 (SDA) | OLED SDA & RTC SDA | I2C Data (parallel)  
@@ -20,13 +19,11 @@ PIN CONNECTION SCHEME:
 | D4	| DOWN Button	| INPUT_PULLUP  
 | D5	| Relay Module IN | Active LOW  
 | GND | Relay GND	 | Ground  
----------------------------------------------------------------  
 
 
 
 
 Complete Settings Menu:
--------------------------------------------
 | No	| Menu	| Value |
 | :--- | :---: | ---: | 
 | 1	|Set RTC Hour | 00-23 |
@@ -39,7 +36,6 @@ Complete Settings Menu:
 | 8	|EVENING (Minute) | 00-59 |
 | 9	|Watering Duration | 5-240 seconds |
 | 10 |Display Off Time  | 1-60 minutes |
--------------------------------------------
 
 HOW IT WORKS (BRIEF OVERVIEW):
 
